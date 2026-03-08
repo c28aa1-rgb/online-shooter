@@ -1,0 +1,16 @@
+{
+  "name": "online-shooter",
+  "productName": "online-shooter",
+  "description": "My Electron application description",
+  "keywords": [],
+  "main": "./main.js",
+  "version": "1.0.0",
+  "author": "c28aa1",
+  "scripts": {
+    "start": "electron ."
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "electron": "40.1.0"
+  }
+}
